@@ -1,1 +1,12 @@
-# sdk-typescript
+# RinSync — sdk-typescript
+
+TypeScript application SDK.
+
+RinSync is a self-hostable federated community and messaging platform. Users, communities and applications have independent authorities. Remote application installation requires community consent, not a central gateway.
+
+## Planned layout
+- src/client
+- src/events
+- test
+
+Early development; not production ready. See [protocol](https://github.com/RinSync/protocol) and docs/design.md. License: see LICENSE. Earlier releases retain their original license.
